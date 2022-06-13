@@ -1,19 +1,19 @@
-##Simple condition
+## Simple condition
 ```
 SELECT * FROM mytable 
 WHERE UserName='davood'
 ```
-##Multiple conditions
+## Multiple conditions
 ```
 SELECT * FROM mytable 
 WHERE UserName='davood' AND DateTime = '1401-03-03'
 ```
-##Between
+## Between
 ```
 SELECT * FROM mytable 
 WHERE UserName='fallah2' and DateTime between '1401-03-02 00:00:00' and '1401-03-03 00:00:00'
 ```
-##Exclude results
+## Exclude results
 >simple:
 ```
 select * from mytable 
