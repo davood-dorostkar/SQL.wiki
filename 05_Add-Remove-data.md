@@ -10,3 +10,8 @@ DELETE FROM tableName WHERE id=1
 ```
 DELETE FROM tableName 
 ```
+### Reset table
+this deletes all data in table and resets id to the beginning
+```
+TRUNCATE TABLE tableName ;
+```
