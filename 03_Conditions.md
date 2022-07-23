@@ -33,3 +33,7 @@ SELECT * FROM tableName WHERE item IS NULL;
 ```
 SELECT * FROM tableName WHERE item IS NOT NULL;
 ```
+you can select a column based on non-selected columns:
+```
+SELECT firstName FROM tableName WHERE lastName IS NULL;
+```
